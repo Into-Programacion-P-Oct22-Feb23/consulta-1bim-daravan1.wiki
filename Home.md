@@ -14,6 +14,8 @@ ____
 
 En el uso de esta función se recibe como parámetro un **str** por defecto así que para ingresar datos de otro tipo se debe hacer la conversión del tipo de dato. Esto se puede lograr colocando el tipo de dato que queremos que el **input** lea, por ejemplo para recoger una respuesta que sea de tipo **int** se tendrá que colocar un **int** que encapsule al **input** de esta manera **int(input( ))**. En el caso se quiera leer un respuesta de tipo decimal se tendría que utilizar el mismo método **float(input( ))**.
 
+### Ejemplo02
+
 <img src= https://user-images.githubusercontent.com/115649501/204190112-35719eae-02dd-41fd-a85a-2be675e08497.png width=40% height=50%>
 
 Como se puede observar en el ejemplo a pesar de que lo que se escriba como respuesta es lo mismo, las dos respuestas son de tipos distintos. Al usar solo **input** la respuesta es de tipo **str** mientras que al convertirlo con **float(input( ))** la respuesta se vuelve de tipo **float**.
