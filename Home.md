@@ -16,6 +16,6 @@ En el uso de esta función se recibe como parámetro un **str** por defecto así
 
 ### Ejemplo02
 
-<img src= https://user-images.githubusercontent.com/115649501/204190112-35719eae-02dd-41fd-a85a-2be675e08497.png width=40% height=50%>
+<img src= https://user-images.githubusercontent.com/115649501/204191027-c5dec9de-2a35-4667-a038-4ad93a35dde1.png width=40% height=50%>
 
 Como se puede observar en el ejemplo a pesar de que lo que se escriba como respuesta es lo mismo, las dos respuestas son de tipos distintos. Al usar solo **input** la respuesta es de tipo **str** mientras que al convertirlo con **float(input( ))** la respuesta se vuelve de tipo **float**.
